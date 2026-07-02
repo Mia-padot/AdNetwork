@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mia-padot.github.io/AdNetwork/sitemap.xml
